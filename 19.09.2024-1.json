@@ -1,0 +1,25 @@
+{
+    "name": "Roy Jones",
+    "age": 37,
+    "address": {
+        "street": "Keith Mountain",
+        "city": "New Robin",
+        "state": "California",
+        "zip": "32855"
+    },
+    "contact": {
+        "phone": "+1-220-485-7326x722",
+        "servicePhone": "800257847"
+    },
+    "birthday": "1988-09-07",
+    "ip": "182.26.150.116",
+    "foo": "bar",
+    "profile": {
+        "about": "Run agreement fight those. Sit create study start sing girl page.\nBoy staff general between. Civil air establish make back. Response four her detail after get beat.",
+        "bio": "Station standard miss part suddenly do. Executive no already return foreign share. Fly idea with these issue wait address last."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
