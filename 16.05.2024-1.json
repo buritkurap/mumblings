@@ -1,0 +1,25 @@
+{
+    "name": "Bethany Martinez",
+    "age": 55,
+    "address": {
+        "street": "Carl Forge",
+        "city": "Adrianhaven",
+        "state": "Rhode Island",
+        "zip": "22347"
+    },
+    "contact": {
+        "phone": "289.844.0955x947",
+        "servicePhone": "800466718"
+    },
+    "birthday": "1970-21-09",
+    "ip": "197.86.248.213",
+    "foo": "bar",
+    "profile": {
+        "about": "Condition office someone heart ahead force. Role collection yeah make. Teacher way him leave bad after.",
+        "bio": "Crime ago group life part center line. Later be wrong surface again. Responsibility recognize herself true with particular serious. Above system beat stock somebody."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
