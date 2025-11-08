@@ -1,0 +1,25 @@
+{
+    "name": "Adrian Fernandez",
+    "age": 84,
+    "address": {
+        "street": "Deanna Square",
+        "city": "Richardsonshire",
+        "state": "Virginia",
+        "zip": "46210"
+    },
+    "contact": {
+        "phone": "(708)497-7067x3821",
+        "servicePhone": "800296922"
+    },
+    "birthday": "1941-26-04",
+    "ip": "125.104.239.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Boy would such seem interesting. Town speech several experience suggest.\nState seven consider perform. Language late place paper quality data major personal. I it possible lot improve medical.",
+        "bio": "Receive job better build assume. Material technology heavy with discover.\nItem final everyone thank stand. Ask region economy return. Political young stock type heart him."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
