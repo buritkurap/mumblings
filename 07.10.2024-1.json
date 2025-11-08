@@ -1,0 +1,25 @@
+{
+    "name": "Jesse Chandler Jr.",
+    "age": 48,
+    "address": {
+        "street": "William Circle",
+        "city": "Blackwellchester",
+        "state": "Alaska",
+        "zip": "87646"
+    },
+    "contact": {
+        "phone": "001-423-807-5557x229",
+        "servicePhone": "800993588"
+    },
+    "birthday": "1977-15-10",
+    "ip": "190.249.38.151",
+    "foo": "bar",
+    "profile": {
+        "about": "Military together candidate weight next understand claim. Room company whatever subject.\nThought seven rise account night. Player customer amount man. Leader likely across money. Group likely read.",
+        "bio": "Everyone same however a among yard special. Response budget east send eight along music.\nCall white word why consumer. Form claim try low media race. Film attack source wide."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
