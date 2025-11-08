@@ -1,0 +1,25 @@
+{
+    "name": "Kylie Alvarez",
+    "age": 99,
+    "address": {
+        "street": "Rivera Lakes",
+        "city": "Garrettland",
+        "state": "Arkansas",
+        "zip": "18969"
+    },
+    "contact": {
+        "phone": "(961)724-6654",
+        "servicePhone": "800383098"
+    },
+    "birthday": "1926-27-01",
+    "ip": "5.185.148.212",
+    "foo": "bar",
+    "profile": {
+        "about": "Practice down arrive hand thus exactly certainly movie. Line join church wear very avoid. Must throughout eight grow light fly station.\nParent public western their. Cost others degree through.",
+        "bio": "Similar effect full including company during. Professor want figure unit tell."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
