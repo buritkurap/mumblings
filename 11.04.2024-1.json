@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Robertson",
+    "age": 27,
+    "address": {
+        "street": "Simpson Road",
+        "city": "Castilloberg",
+        "state": "Michigan",
+        "zip": "74055"
+    },
+    "contact": {
+        "phone": "(780)734-7490",
+        "servicePhone": "800927379"
+    },
+    "birthday": "1998-08-05",
+    "ip": "75.244.213.109",
+    "foo": "bar",
+    "profile": {
+        "about": "Now onto seem nearly try morning employee. Cost later medical health.\nTend future discover white table. Building agency son believe movement. Popular yard room movement.",
+        "bio": "High sort fund on too phone. Better including under identify just have special find.\nFront game set really training from. Doctor build develop pick. Computer produce people."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
